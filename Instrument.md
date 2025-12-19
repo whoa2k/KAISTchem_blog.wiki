@@ -1,0 +1,52 @@
+<H1> 분석장비 </H1>
+
+<H2> 1. DSC </H2>
+- Differential Scanning Calorimeter <br>
+- 담당교수 : 서명은 prof. <br>
+- Contact : NanoPSG lab // 담당자 : 김영호 (내선 2854) updated : 2024.12.<br>
+- Information : <a href="Manual-DSC1"> DSC 매뉴얼</a> <br>
+
+<H2> 2. ICP-OES </H2>
+- Inductively Coupled Plasma - Optical Emission Spectroscopy
+- 담당교수 : 송현준 prof. <br>
+- Contact : Nanocatalyst Research Lab // 담당자 : 김강석 (내선 2887) updated : 2024.12.<br>
+- Information : <a href="Manual-ICP1"> ICP 매뉴얼</a> <br>
+
+<H2> 3. CD Spectrometer </H2>
+- CD Spectrometer
+- 담당교수 : 서명은 prof. <br>
+- Contact : NanoPSG lab // 담당자 : 김영호 (내선 2854) updated : 2024.12.<br>
+- Information : <a href="Manual-CD1"> CD 매뉴얼</a> <br>
+
+<H2> 4. Raman  </H2>
+- Raman Spectroscopy
+- 담당교수 : 백무현 prof.<br>
+- Contact : TMCM Lab // 담당자 : 윤초록(박기영 prof. lab) (내선 2859) updated : 2024.12.<br>
+- Information : <a href="Manual-Raman1"> Raman 매뉴얼</a> <br>
+
+__________________________________________________
+<H1> 부속장비 </H1>
+
+<H2> 1. 저울 </H2>
+- Analytical Balance <br>
+- 담당교수 : 서명은 prof. <br>
+- Contact : NanoPSG lab // 담당자 : 김영호 (내선 2854) updated : 2024.12.<br>
+- Information : <a href="Manual-Balance1"> Balance 매뉴얼</a> <br>
+
+<H2> 2. 3차증류수  </H2>
+- Ultrapure Water System  <br>
+- 담당교수 : 학과장 <br>
+- Contact : 김용정 (내선 2898) updated : 2024.12.<br>
+- Information : <a href="Manual-DDW1"> 증류장치 매뉴얼</a> <br>
+
+<H2> 3. 제빙기  </H2>
+- Ice Maker  <br>
+- 담당교수 : 학과장 <br>
+- Contact : 김용정 (내선 2898) updated : 2024.12.<br>
+- Information : <a href="Manual-Ice1"> 제빙기 매뉴얼</a> <br>
+
+<H2> 4. 흄후드  </H2>
+- Fume Hood  <br>
+- 담당교수 : 학과장 <br>
+- Contact : 김용정 (내선 2898) updated : 2024.12.<br>
+- Information : <a href="Manual-Hood1"> Fume Hood 매뉴얼</a> <br>
