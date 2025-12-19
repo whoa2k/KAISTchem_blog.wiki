@@ -20,6 +20,6 @@
 * Data Server 
 <img width="480" height="250" alt="image" src="https://github.com/user-attachments/assets/92edb1eb-1c54-447f-9244-71febf280b43" />
 
-IP : 143.248.34.82
-ID / Password : Check instruction written at Monitor of DSC Computer
-Port : 22
+IP : 143.248.34.82 <br>
+ID / Password : Check instruction written at Monitor of DSC Computer <br>
+Port : 22 <br>
