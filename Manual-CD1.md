@@ -8,3 +8,4 @@
 
 * 관련장비 <Br>
 >> Gas Autoswitcher <br>
+<img width="400" height="237" alt="image" src="https://github.com/user-attachments/assets/cd0acbfe-6182-44d9-afb5-eaa5cec9eec6" />
