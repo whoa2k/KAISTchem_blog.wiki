@@ -34,27 +34,27 @@ __________________________________________________
 <H2> 1. 저울 </H2>
 - Analytical Balance <br>
 - 담당교수 : 서명은 prof. <br>
-- Contact : NanoPSG lab // 담당자 : 김영호 (내선 2854) updated : 2024.12.<br>
+- Contact : NanoPSG lab // 담당자 : 김영호 (내선 2854) <br>
 - Link : <a href="Manual-Balance1"> Balance 정보</a> <br>
 - Information updated : 2024.12.
 
 <H2> 2. 3차증류수  </H2>
 - Ultrapure Water System  <br>
 - 담당교수 : 학과장 <br>
-- Contact : 김용정 (내선 2898) updated : 2024.12.<br>
+- Contact : 김용정 (내선 2898) <br>
 - Link : <a href="Manual-DDW1"> 증류장치 정보</a> <br>
 - Information updated : 2024.12.
 
 <H2> 3. 제빙기  </H2>
 - Ice Maker  <br>
 - 담당교수 : 학과장 <br>
-- Contact : 김용정 (내선 2898) updated : 2024.12.<br>
+- Contact : 김용정 (내선 2898) <br>
 - Link : <a href="Manual-Ice1"> 제빙기 정보</a> <br>
 - Information updated : 2024.12.
 
 <H2> 4. 흄후드  </H2>
 - Fume Hood  <br>
 - 담당교수 : 학과장 <br>
-- Contact : 김용정 (내선 2898) updated : 2024.12.<br>
+- Contact : 김용정 (내선 2898) <br>
 - Link : <a href="Manual-Hood1"> Fume Hood 정보</a> <br>
 - Information updated : 2024.12.
