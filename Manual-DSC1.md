@@ -5,7 +5,9 @@
 * 주의사항 
 > Air Dryer와 N2 generator가 켜져 있는 상태에서 사용 <br>
 
-* 관련장비 <Br>
+* 부대장비 <Br>
+>> Cooling Unit <br>
+>> Autosampler <br>
 >> Air Dryer <br>
 >> N2 generator <br>
 
