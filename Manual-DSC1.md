@@ -9,9 +9,12 @@
 >> Cooling Unit <br>
 >> Autosampler <br>
 >> Air Dryer <br>
+- 제조사 : 경원기계
 <img width="400" height="608" alt="image" src="https://github.com/user-attachments/assets/6be011a9-34b7-40c8-a4d1-20b1f4dba9db" />
 
 >> N2 generator <br>
+- 제조사 : Peak Scientific <br>
+- 모델 : Precision Nitrogen 600cc <br>
 <img width="400" height="299" alt="image" src="https://github.com/user-attachments/assets/4b6ec993-fb63-4fe7-bd51-efbb3c57c2e4" />
 
 
