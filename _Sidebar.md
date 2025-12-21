@@ -2,7 +2,7 @@
 
 * [홈으로](Home)
 * [장비 목록](Instrument) 
-> [DSC](Manual-DSC1)
-> [ICP-OES](Manual-ICP1)
-> [CD](Manual-CD1)
-> [Raman](Manual-Raman1)
+> [DSC](Manual-DSC1)<br>
+> [ICP-OES](Manual-ICP1)<br>
+> [CD](Manual-CD1)<br>
+> [Raman](Manual-Raman1)<br>
