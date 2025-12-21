@@ -1,3 +1,17 @@
+* 모델명 : TA DSC25 
+* 홈페이지 : [[Waters](https://www.tainstruments.com/products/thermal-analysis/differential-scanning-calorimeters/?lang=ko&gad_source=1&gad_campaignid=21025802572&gclid=Cj0KCQiA0p7KBhCkARIsAE6Xlamez6_bkGeDCt3joXqRrdU3edsgrrTUWa8txxsvvzD3go2QRZ-cJOkaAhEsEALw_wcB)]
+<img width="400" height="296" alt="image" src="https://github.com/user-attachments/assets/b5040054-1997-4d05-bf0a-968bff201963" />
+
+* 주의사항 
+> Air Dryer와 N2 generator가 켜져 있는 상태에서 사용 <br>
+
+* 관련장비 <Br>
+>> Air Dryer <br>
+>> N2 generator <br>
+
+
+____________________________________________
+
 * Software 
 
 1.  Click 'Free version' tab and  download 'TRIOS' program
