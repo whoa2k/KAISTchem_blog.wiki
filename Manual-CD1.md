@@ -1,0 +1,10 @@
+* 모델명 : JASCO J-1500 CD Spectrometer
+* 홈페이지 : [[JASCO](https://jascoinc.com/products/spectroscopy/circular-dichroism/j-1000-series-models/j-1500-circular-dichroism-spectrophotometer/)]
+<img width="400" height="216" alt="image" src="https://github.com/user-attachments/assets/90dca9fc-b8d3-4b1d-9a9f-d7b4eccf03dc" />
+
+
+* 주의사항 
+> N2 gas 잔량을 확인하고 사용할 것 <br>
+
+* 관련장비 <Br>
+>> Gas Autoswitcher <br>
