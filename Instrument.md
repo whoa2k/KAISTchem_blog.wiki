@@ -17,7 +17,7 @@
 <H2> 3. CD Spectrometer </H2>
 - CD Spectrometer<br>
 - 담당교수 : 서명은 prof. <br>
-- Contact : NanoPSG lab // 담당자 : 김영호 (내선 2854) updated : 2024.12.<br>
+- Contact : NanoPSG lab // 담당자 : 김영호 (내선 2854) <br>
 - Link : <a href="Manual-CD1"> CD 정보</a> <br>
 - Information updated : 2024.12.
 
