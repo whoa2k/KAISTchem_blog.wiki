@@ -9,3 +9,4 @@
 * 관련장비 <Br>
 >> Fume Hood <Br>
 >> Gas Autoswitcher <br>
+<img width="400" height="283" alt="image" src="https://github.com/user-attachments/assets/d34fe167-f4d5-432a-a9ec-40f57ba9a7b8" />
