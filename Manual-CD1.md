@@ -1,6 +1,6 @@
 * 모델명 : JASCO J-1500 CD Spectrometer
 * 홈페이지 : [[JASCO](https://jascoinc.com/products/spectroscopy/circular-dichroism/j-1000-series-models/j-1500-circular-dichroism-spectrophotometer/)]
-<img width="400" height="216" alt="image" src="https://github.com/user-attachments/assets/90dca9fc-b8d3-4b1d-9a9f-d7b4eccf03dc" />
+<img width="400" height="242" alt="image" src="https://github.com/user-attachments/assets/42e42b51-88e8-47ba-bf29-6ff61a9246f4" />
 
 
 * 주의사항 
