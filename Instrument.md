@@ -8,21 +8,21 @@
 - Information updated : 2024.12.
 
 <H2> 2. ICP-OES </H2>
-- Inductively Coupled Plasma - Optical Emission Spectroscopy
+- Inductively Coupled Plasma - Optical Emission Spectroscopy<br>
 - 담당교수 : 송현준 prof. <br>
 - Contact : Nanocatalyst Research Lab // 담당자 : 김강석 (내선 2887) <br>
 - Link : <a href="Manual-ICP1"> ICP 정보</a> <br>
 - Information updated : 2024.12.
 
 <H2> 3. CD Spectrometer </H2>
-- CD Spectrometer
+- CD Spectrometer<br>
 - 담당교수 : 서명은 prof. <br>
 - Contact : NanoPSG lab // 담당자 : 김영호 (내선 2854) updated : 2024.12.<br>
 - Link : <a href="Manual-CD1"> CD 정보</a> <br>
 - Information updated : 2024.12.
 
 <H2> 4. Raman  </H2>
-- Raman Spectroscopy
+- Raman Spectroscopy<br>
 - 담당교수 : 백무현 prof.<br>
 - Contact : TMCM Lab // 담당자 : 윤초록(박기영 prof. lab) (내선 2859) <br>
 - Link : <a href="Manual-Raman1"> Raman 정보</a> <br>
