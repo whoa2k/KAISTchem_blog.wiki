@@ -5,7 +5,7 @@
 - 담당교수 : 서명은 prof. <br>
 - Contact : NanoPSG lab // 담당자 : 양선우 (내선 2854) <br>
 - Link : <a href="Manual-DSC1"> DSC 정보 </a> <br>
-- Information updated : 2024.12.
+- Information updated : 2026.01.
 
 <H2> 2. ICP-OES </H2>
 - Inductively Coupled Plasma - Optical Emission Spectroscopy<br>
@@ -19,7 +19,7 @@
 - 담당교수 : 서명은 prof. <br>
 - Contact : NanoPSG lab // 담당자 : 전다웅 (내선 2854) <br>
 - Link : <a href="Manual-CD1"> CD 정보</a> <br>
-- Information updated : 2024.12.
+- Information updated : 2026.01.
 
 <H2> 4. Raman  </H2>
 - Raman Spectroscopy<br>
