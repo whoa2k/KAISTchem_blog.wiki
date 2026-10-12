@@ -5,20 +5,23 @@
 - 담당교수 : 서명은 prof. <br>
 - Contact : NanoPSG lab // 담당자 : 양선우 (내선 2854) <br>
 - Link : <a href="Manual-DSC1"> DSC 정보 </a> <br>
-- Information updated : 2026.01.
+- Location : E6-4 1125
+- Information updated : 2026.10.
 
 <H2> 2. ICP-OES </H2>
 - Inductively Coupled Plasma - Optical Emission Spectroscopy<br>
 - 담당교수 : 송현준 prof. <br>
 - Contact : Nanocatalyst Research Lab // 담당자 : 김강석 (내선 2887) <br>
 - Link : <a href="Manual-ICP1"> ICP 정보</a> <br>
-- Information updated : 2024.12.
+- Location : E6-4 1125
+- Information updated : 2026.10
 
 <H2> 3. CD Spectrometer </H2>
 - CD Spectrometer<br>
 - 담당교수 : 서명은 prof. <br>
 - Contact : NanoPSG lab // 담당자 : 전다웅 (내선 2854) <br>
 - Link : <a href="Manual-CD1"> CD 정보</a> <br>
+- Location : E6-4 1125
 - Information updated : 2026.01.
 
 <H2> 4. Raman  </H2>
@@ -26,6 +29,7 @@
 - 담당교수 : 백무현 prof.<br>
 - Contact : TMCM Lab // 담당자 : 윤초록(박기영 prof. lab) (내선 2859) <br>
 - Link : <a href="Manual-Raman1"> Raman 정보</a> <br>
+- Location : E6-4 1125
 - Information updated : 2024.12.
 
 __________________________________________________
@@ -36,6 +40,7 @@ __________________________________________________
 - 담당교수 : 서명은 prof. <br>
 - Contact : NanoPSG lab // 담당자 : 김영호 (내선 2854) <br>
 - Link : <a href="Manual-Balance1"> Balance 정보</a> <br>
+- Location : E6-4 1125
 - Information updated : 2024.12.
 
 <H2> 2. 3차증류수  </H2>
@@ -43,6 +48,7 @@ __________________________________________________
 - 담당교수 : 학과장 <br>
 - Contact : 김용정 (내선 2898) <br>
 - Link : <a href="Manual-DDW1"> 증류장치 정보</a> <br>
+- Location : E6-4 1125
 - Information updated : 2024.12.
 
 <H2> 3. 제빙기  </H2>
@@ -50,6 +56,7 @@ __________________________________________________
 - 담당교수 : 학과장 <br>
 - Contact : 김용정 (내선 2898) <br>
 - Link : <a href="Manual-Ice1"> 제빙기 정보</a> <br>
+- Location : E6-4 1125
 - Information updated : 2024.12.
 
 <H2> 4. 흄후드  </H2>
@@ -57,4 +64,5 @@ __________________________________________________
 - 담당교수 : 학과장 <br>
 - Contact : 김용정 (내선 2898) <br>
 - Link : <a href="Manual-Hood1"> Fume Hood 정보</a> <br>
+- Location : E6-4 1125
 - Information updated : 2024.12.
