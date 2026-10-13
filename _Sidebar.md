@@ -6,3 +6,4 @@
 > [ICP-OES](Manual-ICP1)<br>
 > [CD](Manual-CD1)<br>
 > [Raman](Manual-Raman1)<br>
+> [Plasma](Manual-Glow1)<br>
