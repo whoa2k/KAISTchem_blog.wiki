@@ -32,6 +32,13 @@
 - Location : E6-4 1125 <br>
 - Information updated : 2024.12.
 
+<H2> 5. 플라즈마 처리기 </H2>
+- Glow Discharge Cleaning System <br>
+- 담당교수 : 강진영 prof.<br>
+- Contact : 강진영 Lab // 담당자 : 강진영 (강진영 prof. lab) (내선 2871) <br>
+- Link : <a href="Manual-Glow1"> Glow Discharge Cleaning System 정보</a> <br>
+- Location : E6-6 618 <br>
+- Information updated : 2026.10.
 __________________________________________________
 <H1> 부속장비 </H1>
 
