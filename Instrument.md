@@ -43,7 +43,8 @@
 
 <H2> 6. SC-XRD </H2>
 - Single Crystal X-ray Diffractometer <br>
-- Contact : 담당자 : 백윤정 (백윤정 prof. lab) (내선 2869) <br>
+- 담당교수 : 백윤정 prof.<br>
+- Contact :The Baek Group 담당자 : 백윤정 (백윤정 prof. lab) (내선 2869) <br>
 - Link : <a href="Manual-XRD1"> SC-XRD 정보</a> <br>
 - Location : E6-6 617 <br>
 - Information updated : 2026.10.
