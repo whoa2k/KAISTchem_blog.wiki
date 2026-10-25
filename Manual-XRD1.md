@@ -3,8 +3,6 @@
 * 홈페이지 : [[Bruker](https://www.bruker.com/en/products-and-solutions/diffractometers-and-x-ray-microscopes/single-crystal-x-ray-diffractometers/d8-quest.html)]<BR>
 <BR>
 * 위치 : E6-6 617호<BR>
-* 장비책임자 : 백윤정<BR>
-* 설치년도 : 2024<BR>
 
 * 주의사항 
 
