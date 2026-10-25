@@ -7,3 +7,4 @@
 > [CD](Manual-CD1)<br>
 > [Raman](Manual-Raman1)<br>
 > [Plasma](Manual-Glow1)<br>
+> [SC-XRD](Manual-XRD1)<br>
