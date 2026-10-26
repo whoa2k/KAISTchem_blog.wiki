@@ -29,7 +29,7 @@
 - 담당교수 : 백무현 prof.<br>
 - Contact : TMCM Lab // 담당자 : 윤초록(박기영 prof. lab) (내선 2859) <br>
 - Link : <a href="Manual-Raman1"> Raman 정보</a> <br>
-- Location : E6-4 1125 <br>
+- Location : E6-4 1125, 1127<br>
 - Information updated : 2024.12.
 
 <H2> 5. 플라즈마 처리기 </H2>
@@ -47,6 +47,43 @@
 - Contact :The Baek Group 담당자 : 백윤정 (백윤정 prof. lab) (내선 2869) <br>
 - Link : <a href="Manual-XRD1"> SC-XRD 정보</a> <br>
 - Location : E6-6 617 <br>
+- Information updated : 2026.10.
+<br>
+<br>
+
+<H2> 7. 자동화 흐름 반응 시스템 </H2>
+- Autonomous Flow Reactor System <br>
+- 담당교수 : 박윤수 prof.<br>
+- Contact :Park Research Group 담당자 : 박윤수(박윤수 prof. lab)(내선 2861) <br>
+- Link : <a href="Manual-Flow1"> Flow Reactor 정보</a> <br>
+- Location : E6-4 1128 <br>
+- Information updated : 2026.10.
+<br>
+
+<H2> 8. SEM </H2>
+- Scanning Electron Microscope <br>
+- 담당교수 : 한상우 prof.<br>
+- Contact :  담당자 : 한상우(한상우 prof. lab) (내선 ) <br>
+- Link : <a href="Manual-SEM1"> SEM 정보</a> <br>
+- Location : E6-4 1127 <br>
+- Information updated : 2026.10.
+<br>
+
+<H2> 9. TEM </H2>
+- Ultra High Resolution Electron Microscope System <br>
+- 담당교수 : 한상우 prof.<br>
+- Contact : 담당자 : 한상우(한상우 prof. lab)(내선 ) <br>
+- Link : <a href="Manual-TEM1"> TEM 정보</a> <br>
+- Location : E6-4 1101 <br>
+- Information updated : 2026.10.
+<br>
+
+<H2> 10. Confocal Microscope </H2>
+- Confocal Microscope <br>
+- 담당교수 : 정용원 prof.<br>
+- Contact :  담당자 : 정용원(정용원 prof.(내선 ) <br>
+- Link : <a href="Manual-Confocal1"> Confocal 정보</a> <br>
+- Location : E6-6 517 <br>
 - Information updated : 2026.10.
 <br>
 __________________________________________________
