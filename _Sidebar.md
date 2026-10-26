@@ -11,4 +11,4 @@
 > [Flow Reactor](Manual-Flow1)<br>
 > [SEM](Manual-SEM1)<br>
 > [TEM](Manual-TEM1)<br>
-> [Confocal](Manual-Confocal1)<br>
+> [Confocal Microscope](Manual-Confocal1)<br>
