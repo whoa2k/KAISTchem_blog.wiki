@@ -30,7 +30,7 @@
 - Contact : TMCM Lab // 담당자 : 윤초록(박기영 prof. lab) (내선 2859) <br>
 - Link : <a href="Manual-Raman1"> Raman 정보</a> <br>
 - Location : E6-4 1125, 1127<br>
-- Information updated : 2024.12.
+- Information updated : 2026.10.
 
 <H2> 5. 플라즈마 처리기 </H2>
 - Glow Discharge Cleaning System <br>
