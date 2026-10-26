@@ -1,5 +1,5 @@
 * 모델명 : Syrris Asia Premium Flow Chemistry System / Bruker Fourier 80<BR>
-* 홈페이지 : [[Syrris](https://www.syrris.com/product/asia-flow-chemistry-system/)] [[Bruker](https://www.bruker.com/en/products-and-solutions/mr/nmr/fourier80.html)]<BR>
+* 홈페이지 : [[Syrris](https://www.syrris.com/product/asia-premium-flow-chemistry-system/)] [[Bruker](https://www.bruker.com/en/products-and-solutions/mr/nmr/fourier80.html)]<BR>
 
 <BR>
 
