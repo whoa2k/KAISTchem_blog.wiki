@@ -63,7 +63,7 @@
 <H2> 8. SEM </H2>
 - Scanning Electron Microscope <br>
 - 담당교수 : 한상우 prof.<br>
-- Contact :  담당자 : 한상우(한상우 prof. lab) (내선 ) <br>
+- Contact : Center for Nanotectonics 담당자 : 한상우(한상우 prof. lab) (내선 2852) <br>
 - Link : <a href="Manual-SEM1"> SEM 정보</a> <br>
 - Location : E6-4 1127 <br>
 - Information updated : 2026.10.
@@ -72,7 +72,7 @@
 <H2> 9. TEM </H2>
 - Ultra High Resolution Electron Microscope System <br>
 - 담당교수 : 한상우 prof.<br>
-- Contact : 담당자 : 한상우(한상우 prof. lab)(내선 ) <br>
+- Contact : Center for Nanotectonics 담당자 : 한상우(한상우 prof. lab) (내선 2852) <br>
 - Link : <a href="Manual-TEM1"> TEM 정보</a> <br>
 - Location : E6-4 1101 <br>
 - Information updated : 2026.10.
@@ -81,7 +81,7 @@
 <H2> 10. Confocal Microscope </H2>
 - Confocal Microscope <br>
 - 담당교수 : 정용원 prof.<br>
-- Contact :  담당자 : 정용원(정용원 prof.(내선 ) <br>
+- Contact : Jung Lab 담당자 : 정용원(정용원 prof.(내선 2857 ) <br>
 - Link : <a href="Manual-Confocal1"> Confocal 정보</a> <br>
 - Location : E6-6 517 <br>
 - Information updated : 2026.10.
