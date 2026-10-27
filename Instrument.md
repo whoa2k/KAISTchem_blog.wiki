@@ -81,9 +81,18 @@
 <H2> 10. Confocal Microscope </H2>
 - Confocal Microscope <br>
 - 담당교수 : 정용원 prof.<br>
-- Contact : Jung Lab 담당자 : 정용원(정용원 prof.(내선 2857 ) <br>
+- Contact : Jung Lab 담당자 : 정용원(정용원 prof. lab ) (내선 2857 ) <br>
 - Link : <a href="Manual-Confocal1"> Confocal 정보</a> <br>
 - Location : E6-6 517 <br>
+- Information updated : 2026.10.
+<br>
+
+<H2> 11. EPR </H2>
+- Electron Paramagnetic Resonance Spectrometer <br>
+- 담당교수 : 홍승우 prof.<br>
+- Contact : Lim Lab 담당자 : 임미희 (임미희 prof. lab) (내선 2866 ) <br>
+- Link : <a href="Manual-EPR1"> EPR 정보</a> <br>
+- Location : E6-6 617 <br>
 - Information updated : 2026.10.
 <br>
 __________________________________________________
