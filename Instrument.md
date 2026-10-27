@@ -3,7 +3,7 @@
 <H2> 1. DSC </H2>
 - Differential Scanning Calorimeter <br>
 - 담당교수 : 서명은 prof. <br>
-- Contact : NanoPSG lab // 담당자 : 양선우 (내선 2854) <br>
+- Contact : NanoPSG lab // 담당자 : 양선우 (서명은 prof.) (내선 2854) <br>
 - Link : <a href="Manual-DSC1"> DSC 정보 </a> <br>
 - Location : E6-4 1125 <br>
 - Information updated : 2026.10.
@@ -11,7 +11,7 @@
 <H2> 2. ICP-OES </H2>
 - Inductively Coupled Plasma - Optical Emission Spectroscopy<br>
 - 담당교수 : 송현준 prof. <br>
-- Contact : Nanocatalyst Research Lab // 담당자 : 김강석 (내선 2887) <br>
+- Contact : Nanocatalyst Research Lab // 담당자 : 송현준 (송현준 prof. lab)(내선 2887) <br>
 - Link : <a href="Manual-ICP1"> ICP 정보</a> <br>
 - Location : E6-4 1125 <br>
 - Information updated : 2026.10
@@ -19,7 +19,7 @@
 <H2> 3. CD Spectrometer </H2>
 - CD Spectrometer<br>
 - 담당교수 : 서명은 prof. <br>
-- Contact : NanoPSG lab // 담당자 : 전다웅 (내선 2854) <br>
+- Contact : NanoPSG lab // 담당자 : 전다웅 (서명은 prof. lab) (내선 2854) <br>
 - Link : <a href="Manual-CD1"> CD 정보</a> <br>
 - Location : E6-4 1125 <br>
 - Information updated : 2026.01.
