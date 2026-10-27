@@ -12,3 +12,4 @@
 > [SEM](Manual-SEM1)<br>
 > [TEM](Manual-TEM1)<br>
 > [Confocal Microscope](Manual-Confocal1)<br>
+> [EPR](Manual-EPR1)<br>
